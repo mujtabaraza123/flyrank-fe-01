@@ -60,18 +60,16 @@ npm run dev
 ```
 Open [http://localhost:3000](http://localhost:3000) in your browser to view the verification interface.
 
-### 4. Type Checking & Verification
-Validate TypeScript types across the codebase:
-```bash
-npm run typecheck
-```
+### 4. Environment Verification Checklist
 
-### 5. Production Build
-Compile and bundle the application for production deployment:
-```bash
-npm run build
-```
-The optimized static build artifacts will be generated in the `dist/` directory.
+Run the following commands to verify that your development toolchain is functioning correctly:
+
+| Verification Step | Command | Expected Outcome |
+| :--- | :--- | :--- |
+| **Dev Server** | `npm run dev` | Starts HMR dev server at `http://localhost:3000` displaying the **Environment Active** status badge |
+| **Type Check** | `npm run typecheck` | `tsc` completes cleanly with **0 errors** |
+| **Production Build** | `npm run build` | Compiles type-checked static bundle into `dist/index.html` and `dist/assets/` |
+| **Preview Build** | `npm run preview` | Serves the production build locally for final QA |
 
 ---
 
