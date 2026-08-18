@@ -1,4 +1,5 @@
 import React from 'react'
+import SettingsForm from './components/SettingsForm'
 
 export const App: React.FC = () => {
   const envInfo = [
@@ -28,6 +29,9 @@ export const App: React.FC = () => {
           </div>
         ))}
       </div>
+
+      {/* Settings form added below the environment status to preserve existing UI */}
+      <SettingsForm />
     </main>
   )
 }
