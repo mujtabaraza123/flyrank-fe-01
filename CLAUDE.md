@@ -37,3 +37,13 @@ All commit messages must follow the [Conventional Commits specification](https:/
 - Keep all modifications minimal, purposeful, and verifiable.
 - Always run `npm run typecheck` or `npm run build` to verify changes before finalizing work.
 - Maintain clean, self-descriptive git history adhering to Conventional Commits.
+
+---
+
+## Project Rules
+
+1. Preserve the existing environment verification UI when adding new features; do not remove or replace existing functionality unless explicitly requested.
+2. Settings and form controls must use semantic HTML, explicit labels, keyboard-accessible controls, and appropriate ARIA attributes where needed.
+3. Form validation must explicitly handle required, invalid, empty, and boundary inputs, and password confirmation must be checked before submission.
+4. Before committing application changes, run `npm run typecheck` and `npm run build` and fix any errors.
+5. Keep feature scope controlled: do not create additional components, utilities, dependencies, or abstractions unless they are justified by the requirements.
